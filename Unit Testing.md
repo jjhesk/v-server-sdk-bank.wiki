@@ -33,7 +33,7 @@
   1.5 set vendor selection, title, T and C, Coupon details, offer expiry date, redeem days = 4, and also enter proper information on the rest of the fields as desired.
   1.6 Publish this post
 2. go back to the same post and using Add Coupon Metabox and adding 10 coupon codes
-  2.1 Please generate the codes from http://www.randomcodegenerator.com/generate-codes#result
+  2.1 Please generate the codes from [Code Gen](http://www.randomcodegenerator.com/generate-codes#result)
   2.2 Update the post
 3. Using the VcoinApp and login as a user with more than 300 coins.
 4. Find the post for that e-coupon as mentioned above.
