@@ -1,4 +1,4 @@
-* ##Login platform UAT test run down list
+##Login platform UAT test run down list
 
 1. login as a developer
   1.1 go to the developer profile to check the vcoin served number (1)
