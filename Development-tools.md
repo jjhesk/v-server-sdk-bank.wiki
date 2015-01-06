@@ -1,2 +1,2 @@
 Code Generator:
- - [Short Code](http://generatewp.com/shortcodes/)
+ - [Shortcode Generator](http://generatewp.com/shortcodes/)
