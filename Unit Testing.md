@@ -1,4 +1,4 @@
-##Login platform UAT test run down list
+* ##Login platform UAT test run down list
 
 1. login as a developer
   1.1 go to the developer profile to check the vcoin served number (1)
@@ -26,19 +26,18 @@
 
 ## API rundown
 1. Making e-coupon item on cms server and making settings as following:
-  1.1 set [Game Play] = FIFO Web Redemption
-  1.2 set [Total Stock Available] as a number. For example: 2
-  1.3 set V Coin VAL as a number. For example: 3
-  1.4 set coupon type = unique
-  1.5 set vendor selection, title, T and C, Coupon details, offer expiry date, redeem days = 4, and also enter proper information on the rest of the fields as desired.
-  1.6 Publish this post
+  * set [Game Play] = FIFO Web Redemption
+  * set [Total Stock Available] as a number. For example: 2
+  * set V Coin VAL as a number. For example: 3
+  * set coupon type = unique
+  * set vendor selection, title, T and C, Coupon details, offer expiry date, redeem days = 4, and also enter proper information on the rest of the fields as desired.
+  * Publish this post
 2. go back to the same post and using Add Coupon Metabox and adding 10 coupon codes
-  2.1 Please generate the codes from [Code Gen](http://www.randomcodegenerator.com/generate-codes#result)
-  2.2 Update the post
+  * Please generate the codes from [Code Gen](http://www.randomcodegenerator.com/generate-codes#result)
+  * Update the post
 3. Using the VcoinApp and login as a user with more than 300 coins.
 4. Find the post for that e-coupon as mentioned above.
 5. Make a redemption transaction.
-
 6. Login on the web portal with this user identity.
 7. Go to Coin History.
   7.1 Check for the recent transaction. If the this e-coupon cost 3 coins and there should a transaction history for 3 coins. Check the history time and memo of the transaction.
